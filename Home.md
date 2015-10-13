@@ -24,4 +24,22 @@ ANS;Centralized database
 
          (3)Training of staff
 
-     
+Q#2;WRITE THE Advantages and disadvantages of distributed database system?
+
+     ;;;ADVANTAGES;;;
+
+  (1)Database can be accessed over different network 
+
+   (2)A distributed database secure.
+
+  (3)Data can be join and update from different which are are located in different machine.
+
+       ;;;;DISADVANTAGES;;;;
+
+    (1)cost of staff as more staff is needed.
+
+     (2)Different data formats used in different system.
+
+     (3)Network traffic increased in a distributed database.
+
+     (4)Storage center in database is difficult to maintain in a distributed database system.
